@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BELLFOUNDRY — 72 Cards, One Drowned Bell, the Choir Is Waking</title>
+<style>
+  html, body {
+    margin: 0; padding: 0; width: 100%; height: 100%;
+    background: #06222b; overflow: hidden;
+    font-family: Georgia, "Times New Roman", serif; color: #f2e8d5;
+  }
+  #stage {
+    position: fixed; inset: 0; display: flex;
+    align-items: center; justify-content: center; background: #06222b;
+  }
+  canvas {
+    display: block; width: min(100vw, calc(100vh * 16 / 9));
+    height: min(100vh, calc(100vw * 9 / 16));
+    background: #0a2e38; outline: none; cursor: pointer;
+    box-shadow: 0 0 60px rgba(0, 0, 0, 0.65);
+  }
+  canvas:focus-visible { outline: 3px solid #d9a441; outline-offset: -3px; }
+  #hint {
+    position: fixed; left: 0; right: 0; bottom: 6px; text-align: center;
+    font-size: 13px; letter-spacing: 0.08em; color: rgba(242, 232, 213, 0.55);
+    pointer-events: none; user-select: none;
+  }
+</style>
+</head>
+<body>
+<div id="stage">
+  <canvas id="game" width="1280" height="720" tabindex="0"
+    aria-label="BELLFOUNDRY roguelike deckbuilder. Click a card, then an enemy. Keys 1 to 9 play cards, E ends the turn, M opens the map."></canvas>
+</div>
+<div id="hint">Click the bell to focus &middot; 1&ndash;9 play card &middot; E end turn &middot; M map</div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
