@@ -4,7 +4,7 @@
 ![rank](https://make.fun/badge/best-roguelike-deckbuilder-game-20261212-1600/Azazil1666/bellfoundry-deckbuilder/rank.svg)
 ![reward](https://make.fun/badge/best-roguelike-deckbuilder-game-20261212-1600/Azazil1666/bellfoundry-deckbuilder/reward.svg)
 
-Built for the make.fun bounty: https://make.fun/bounty/best-roguelike-deckbuilder-game-20261212-1600
+Built for the make.fun bounty [Make the best roguelike deckbuilder game](https://make.fun/bounty/best-roguelike-deckbuilder-game-20261212-1600).
 
 **72 CARDS · 24 ENEMIES · 3 ACTS · 30 RELICS · 12 EVENTS · ASCENSION 10**
 
